@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driftmind — a little 3D mindscape</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <div id="ui-overlay">
+    <div id="title-card">
+      <h1>Driftmind</h1>
+      <p>A tiny wandering mind, rendered as a storybook.</p>
+      <p class="controls">WASD move &middot; Space jump &middot; Drag mouse to look &middot; Scroll to zoom</p>
+      <button id="start-btn">Step In</button>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div id="score">Stray Thoughts: <span id="score-count">0</span> / <span id="score-total">0</span></div>
+    </div>
+
+    <div id="win-card" class="hidden">
+      <h2>Every thought found its way home.</h2>
+      <p>The Memory Core is whole again.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
